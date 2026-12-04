@@ -1,0 +1,36 @@
+#Nombre: henry estupiñan sanchez
+#Grupo:213022_427
+#programa: fundamentos de la programacion
+#Centro: CEAD GARAGOA
+
+
+# Matriz de horas trabajadas
+trabajadores = [  
+    ["Mario", 8, 8, 9, 8, 8],
+    ["Maria", 8, 7, 8, 8, 10],
+    ["Pedro", 7, 5, 8, 8, 8],
+    ["Ana", 9, 9, 10, 9, 9]
+]
+
+# Funcion para calcular y clasificar las horas
+def calcular_horas(trabajador):
+    total = sum(trabajador[1:6])
+
+    if total > 40:
+        jornada = "Sobretiempo"
+    else:
+        jornada = "Horario estandar"
+
+    return total, jornada
+
+# Mostrar resultados
+print("REPORTE DE HORAS SEMANALES")
+print("--------------------------")
+
+for trabajador in trabajadores:
+    total, jornada = calcular_horas(trabajador)
+
+    print("Trabajador:", trabajador[0])
+    print("Total de horas:", total)
+    print("Jornada laboral:", jornada)
+    print("--------------------------")
